@@ -34,6 +34,12 @@ public class ServerPlayNetworkHandlerMixin
 	private Vec3d pehkui$onPlayerMove$move(MovementType type, Vec3d movement)
 	{
 		final float scale = ScaleUtils.getMotionScale(player);
-		return scale != 1.0F ? movement.multiply(1.0F / scale) : movement;
+		final float movementScale = ScaleUtils.getMovementSpeedScale(player);
+
+		return scale != 1.0F || movementScale != 1.0F ? movement.multiply(
+			1.0F / (scale * movementScale),
+			1.0F / (scale),
+			1.0F / (scale * movementScale)
+		) : movement;
 	}
 }
