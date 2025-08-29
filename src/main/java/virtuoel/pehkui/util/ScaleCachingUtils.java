@@ -12,6 +12,7 @@ public class ScaleCachingUtils
 		ScaleTypes.INTERACTION_BOX_WIDTH,
 		ScaleTypes.INTERACTION_BOX_HEIGHT,
 		ScaleTypes.MOTION,
+		ScaleTypes.MOVEMENT_SPEED,
 		ScaleTypes.BASE,
 		ScaleTypes.HEIGHT,
 		ScaleTypes.EYE_HEIGHT,
