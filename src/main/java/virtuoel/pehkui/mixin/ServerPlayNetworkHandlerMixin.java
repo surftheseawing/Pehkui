@@ -35,10 +35,11 @@ public class ServerPlayNetworkHandlerMixin
 	{
 		final float scale = ScaleUtils.getMotionScale(player);
 		final float movementScale = ScaleUtils.getMovementSpeedScale(player);
+		final float fallingScale = ScaleUtils.getFallingSpeedScale(player);
 
-		return scale != 1.0F || movementScale != 1.0F ? movement.multiply(
+		return scale != 1.0F || movementScale != 1.0F || fallingScale != 1.0F ? movement.multiply(
 			1.0F / (scale * movementScale),
-			1.0F / (scale),
+			1.0F / (movement.y < 0 ? scale * fallingScale : scale),
 			1.0F / (scale * movementScale)
 		) : movement;
 	}

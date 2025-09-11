@@ -428,6 +428,16 @@ public class ScaleUtils
 		return getTypedScale(entity, ScaleTypes.FALLING, tickDelta);
 	}
 	
+	public static float getFallingSpeedScale(Entity entity, float tickDelta)
+	{
+		return getTypedScale(entity, ScaleTypes.FALLING_SPEED, tickDelta);
+	}
+
+	public static float getFallingSpeedScale(Entity entity)
+	{
+		return getFallingSpeedScale(entity, 1.0F);
+	}
+
 	public static float getStepHeightScale(Entity entity)
 	{
 		return getStepHeightScale(entity, 1.0F);

@@ -75,6 +75,8 @@
 	"pehkui.configgui.scale_limits.movement_speed.maximum": "Maximum value for the scale type pehkui:movement_speed",
 	"pehkui.configgui.scale_limits.falling.minimum": "Minimum value for the scale type pehkui:falling",
 	"pehkui.configgui.scale_limits.falling.maximum": "Maximum value for the scale type pehkui:falling",
+	"pehkui.configgui.scale_limits.falling_speed.minimum": "Minimum value for the scale type pehkui:falling_speed",
+	"pehkui.configgui.scale_limits.falling_speed.maximum": "Maximum value for the scale type pehkui:falling_speed",
 	"pehkui.configgui.scale_limits.step_height.minimum": "Minimum value for the scale type pehkui:step_height",
 	"pehkui.configgui.scale_limits.step_height.maximum": "Maximum value for the scale type pehkui:step_height",
 	"pehkui.configgui.scale_limits.view_bobbing.minimum": "Minimum value for the scale type pehkui:view_bobbing",

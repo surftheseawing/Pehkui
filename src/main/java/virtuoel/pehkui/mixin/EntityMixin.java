@@ -208,10 +208,11 @@ public abstract class EntityMixin implements PehkuiEntityExtensions
 		{
 			final float scale = ScaleUtils.getMotionScale((Entity) (Object) this);
 			final float movementScale = ScaleUtils.getMovementSpeedScale((Entity) (Object) this);
+			final float fallingScale = ScaleUtils.getFallingSpeedScale((Entity) (Object) this);
 
 			return movement.multiply(
 				scale * movementScale,
-				scale,
+				movement.y < 0 ? scale * fallingScale : scale,
 				scale * movementScale
 			);
 		}
