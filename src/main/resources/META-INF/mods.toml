@@ -11,4 +11,5 @@ logoFile="pehkui_icon.png"
 authors="Virtuoel"
 description='''
 Allows resizing of most entities.
++movement_speed
 '''
