@@ -13,4 +13,5 @@ description='''
 Allows resizing of most entities.
 +movement_speed
 +falling_speed
++lesserscale
 '''

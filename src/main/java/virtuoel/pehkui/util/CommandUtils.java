@@ -28,6 +28,7 @@ import virtuoel.pehkui.command.argument.ScaleOperationArgumentType;
 import virtuoel.pehkui.command.argument.ScaleTypeArgumentType;
 import virtuoel.pehkui.server.command.DebugCommand;
 import virtuoel.pehkui.server.command.ScaleCommand;
+import virtuoel.pehkui.server.command.LesserScaleCommand;
 
 public class CommandUtils
 {
@@ -42,6 +43,7 @@ public class CommandUtils
 	
 	public static void registerCommands(final CommandDispatcher<ServerCommandSource> dispatcher)
 	{
+		LesserScaleCommand.register(dispatcher);
 		ScaleCommand.register(dispatcher);
 		DebugCommand.register(dispatcher);
 	}

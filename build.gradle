@@ -84,7 +84,7 @@ else if(project.hasProperty("forge_version")) {
 	}
 }
 
-version += "-movement_speed-falling_speed"
+version += "-movement_speed-falling_speed-lesser_scale"
 
 loom {
 	def access_widener_file = file("src/main/resources/${archives_base_name.replaceAll(/([a-z])([A-Z])/, /$1_$2/).replaceAll(/([A-Z])([A-Z][a-z])/, /$1_$2/).toLowerCase()}.accesswidener")
