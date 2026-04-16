@@ -83,6 +83,7 @@ public class PehkuiConfig
 	{
 		public final ForgeConfigSpec.BooleanValue scaledFallDamage;
 		public final ForgeConfigSpec.BooleanValue scaledMotion;
+		public final ForgeConfigSpec.BooleanValue scaledMovementSpeed;
 		public final ForgeConfigSpec.BooleanValue scaledReach;
 		public final ForgeConfigSpec.BooleanValue scaledAttack;
 		public final ForgeConfigSpec.BooleanValue scaledDefense;
@@ -107,6 +108,9 @@ public class PehkuiConfig
 			this.scaledMotion = builder
 				.translation("pehkui.configgui.scaledMotion")
 				.define("scaledMotion", true);
+			this.scaledMovementSpeed = builder
+				.translation("pehkui.configgui.scaledMovementSpeed")
+				.define("scaledMovementSpeed", true);
 			this.scaledReach = builder
 				.translation("pehkui.configgui.scaledReach")
 				.define("scaledReach", true);

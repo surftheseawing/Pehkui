@@ -206,7 +206,14 @@ public abstract class EntityMixin implements PehkuiEntityExtensions
 	{
 		if (type == MovementType.SELF || type == MovementType.PLAYER)
 		{
-			return movement.multiply(ScaleUtils.getMotionScale((Entity) (Object) this));
+			final float scale = ScaleUtils.getMotionScale((Entity) (Object) this);
+			final float movementScale = ScaleUtils.getMovementSpeedScale((Entity) (Object) this);
+
+			return movement.multiply(
+				scale * movementScale,
+				scale,
+				scale * movementScale
+			);
 		}
 		
 		return movement;
@@ -243,7 +250,10 @@ public abstract class EntityMixin implements PehkuiEntityExtensions
 	@Inject(at = @At("HEAD"), method = "spawnSprintingParticles", cancellable = true)
 	private void pehkui$spawnSprintingParticles(CallbackInfo info)
 	{
-		if (ScaleUtils.getMotionScale((Entity) (Object) this) < 1.0F)
+		final float scale = ScaleUtils.getMotionScale((Entity) (Object) this);
+		final float movementScale = ScaleUtils.getMovementSpeedScale((Entity) (Object) this);
+
+		if (scale * movementScale < 1.0F)
 		{
 			info.cancel();
 		}

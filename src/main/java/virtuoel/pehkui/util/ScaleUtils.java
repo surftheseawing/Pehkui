@@ -477,6 +477,16 @@ public class ScaleUtils
 	{
 		return getConfigurableTypedScale(entity, ScaleTypes.MOTION, PehkuiConfig.COMMON.scaledMotion::get, tickDelta);
 	}
+
+	public static float getMovementSpeedScale(Entity entity)
+	{
+		return getMovementSpeedScale(entity, 1.0F);
+	}
+	
+	public static float getMovementSpeedScale(Entity entity, float tickDelta)
+	{
+		return getConfigurableTypedScale(entity, ScaleTypes.MOVEMENT_SPEED, PehkuiConfig.COMMON.scaledMovementSpeed::get, tickDelta);
+	}
 	
 	public static float getFlightScale(Entity entity)
 	{
